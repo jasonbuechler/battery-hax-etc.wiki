@@ -6,7 +6,8 @@ I recently bought this unbranded chinese balancing BMS board because it was the 
 
 This same board, or nearly-identical boards are sold.... everywhere that sells unbranded chinese stuff: [aliexpress](https://www.aliexpress.com/item/Aihasd-21V-100A-5S-BMS-Li-ion-LMO-Ternary-Lithium-Battery-Protection-Circuit-Board/32831689172.html), banggood, ebay, amazon, etc (just search for "100a 21v bms" or "synopline"). But from my scouring around to find more info, I found... essentially zero more info. The retailers all copy each other's information, including wiring diagrams. (Actually only a fraction of the retailers even had that.) And these seemingly universally used wiring diagrams were awful and labeled uselessly with "contact diagram" and "synopline diagram". I'll include them here so you can see:
 
-[ diagram1 ] [ diagram2 ]
+![](https://github.com/jasonbuechler/battery-hax-etc/blob/master/Aihasd-21V-100A-5S-BMS-Li-ion-LMO-Ternary-diagram-contact.jpg?raw=true)
+![](https://github.com/jasonbuechler/battery-hax-etc/blob/master/Aihasd-21V-100A-5S-BMS-Li-ion-LMO-Ternary-diagram-synopline.jpg?raw=true)
 
 The "synopline" diagram is wired so the draining load uses the same contact/pin as the charging device. This is how older cordless tools worked (like my 18V dewalt and Ryobi "one+" tools). But, did you know synopline is not a word?! Yup! That's right. It sure sounds cool, like it SHOULD have a meaning... but google it and the only place you'll find it is on the specs for this BMS board. (!?!) I'm guessing it has to be a typo/translation error. In any case, I didn't want to fry my battery cells so kept looking for info.
 
@@ -25,4 +26,4 @@ The spec-sheet in that video suggests the board's controller is a BM3451 series 
 
 This spec-sheet is basically a detailed whitepaper and..... includes detailed wiring diagrams! Woot! (I'm also [uploading them to imgur, here](https://imgur.com/a/fwXQVQ9))
 
-![](https://i.imgur.com/tE6a12V.png)
+![](https://github.com/jasonbuechler/battery-hax-etc/blob/master/bm3451-5s-bms-diagram.png?raw=true)
