@@ -4,7 +4,7 @@ I recently bought this unbranded chinese balancing BMS board because it was the 
 
 ## what even is this thing?
 
-This same board, or nearly-identical boards are sold.... everywhere that sells unbranded chinese stuff: [https://www.aliexpress.com/item/Aihasd-21V-100A-5S-BMS-Li-ion-LMO-Ternary-Lithium-Battery-Protection-Circuit-Board/32831689172.html](aliexpress), banggood, amazon, etc (just search for "100a 21v bms" or "synopline"). But from my scouring around to find more info, I found... essentially zero more info. The retailers all copy each other's information, including wiring diagrams. (Actually only a fraction of the retailers even had that.) And these seemingly universally used wiring diagrams were awful and labeled uselessly with "contact diagram" and "synopline diagram". I'll include them here so you can see:
+This same board, or nearly-identical boards are sold.... everywhere that sells unbranded chinese stuff: [aliexpress](https://www.aliexpress.com/item/Aihasd-21V-100A-5S-BMS-Li-ion-LMO-Ternary-Lithium-Battery-Protection-Circuit-Board/32831689172.html), banggood, ebay, amazon, etc (just search for "100a 21v bms" or "synopline"). But from my scouring around to find more info, I found... essentially zero more info. The retailers all copy each other's information, including wiring diagrams. (Actually only a fraction of the retailers even had that.) And these seemingly universally used wiring diagrams were awful and labeled uselessly with "contact diagram" and "synopline diagram". I'll include them here so you can see:
 
 [ diagram1 ] [ diagram2 ]
 
@@ -25,4 +25,4 @@ The spec-sheet in that video suggests the board's controller is a BM3451 series 
 
 This spec-sheet is basically a detailed whitepaper and..... includes detailed wiring diagrams! Woot! (I'm also [uploading them to imgur, here](https://imgur.com/a/fwXQVQ9))
 
-[ legit diagram ]
+![](https://i.imgur.com/tE6a12V.png)
