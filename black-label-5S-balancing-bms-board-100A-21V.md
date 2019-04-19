@@ -1,4 +1,4 @@
-# black-label 5S balancing bms board 100A 21V (5S/4S/3S)
+# unbranded/black-label 5S balancing bms board 100A 21V (5S/4S/3S)
 
 I recently bought this unbranded chinese balancing BMS board because it was the cheapest one that was spec'd for 30+ amps... I knew going in that I'd have to do some research to get some decent instructions for using it, but didn't expect it to be quite so difficult to get more info about.
 
